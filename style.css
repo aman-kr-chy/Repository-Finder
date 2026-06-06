@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+    min-height:100vh;
+     
+}
+
+.container{
+    width:80%;
+    max-width:1000px;
+    margin:40px auto;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:30px;
+    color:#58a6ff;
+}
+
+form{
+    display:flex;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+.search-box{
+    position:relative;
+    flex:1;
+}
+
+.search-icon{
+    width:18px;
+    height:18px;
+    /* fill:#8b949e; */
+    
+
+    position:absolute;
+    left:12px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+#username{
+    width:100%;
+    padding:12px 12px 12px 40px;
+    border:none;
+    border-radius:6px;
+    outline:none;
+    font-size:16px;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    background:#238636;
+    color:white;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2ea043;
+}
+
+.repo-card{
+    background:#161b22;
+    border:1px solid #30363d;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:15px;
+}
+
+.repo-card h2{
+    margin-bottom:10px;
+}
+
+.repo-card h2 a{
+    color:#58a6ff;
+    text-decoration:none;
+}
+
+.repo-card h2 a:hover{
+    text-decoration:underline;
+}
+
+.repo-card p{
+    color:#c9d1d9;
+    margin-bottom:10px;
+}
+
+.repo-info{
+    display:flex;
+    gap:20px;
+    color:#8b949e;
+    font-size:14px;
+}
